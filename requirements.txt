@@ -1,5 +1,5 @@
-fastapi>=0.142.2,<1
-uvicorn>=0.54.0,<1
+fastapi>=0.165.0,<1
+uvicorn>=0.55.0,<1
 # Ergani SDK is vendored in ./vendor/ergani (GitHub main, adds the read services that are
 # not in the PyPI 1.0.1 release). This is its only runtime dependency:
 requests>=2.34.2,<3
